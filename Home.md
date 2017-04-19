@@ -48,10 +48,10 @@ Here we have 3 debug tools, from top to bottom:
 * Minified mode (clicking on the top left corner arrow)
 * DARK theme with 3 defined functions and the logged text when clicking on each F1, F2 and F3
 ___
-![Screenshot_1490278266.png](https://bitbucket.org/repo/5qxe4Mo/images/4140109696-Screenshot_1490278266.png)
+![Screenshot.png](https://github.com/hulab/debugkit/blob/master/resources/screenshot.png)
 ___
-![dark theme](https://bitbucket.org/repo/5qxe4Mo/images/2156605418-gif1.gif)
-![light theme](https://bitbucket.org/repo/5qxe4Mo/images/2419773989-gif2.gif)
+![dark theme](https://github.com/hulab/debugkit/blob/master/resources/theme_dark.gif)
+![light theme](https://github.com/hulab/debugkit/blob/master/resources/theme_light.gif)
 ___
 
 **Have fun!**
