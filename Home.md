@@ -6,6 +6,17 @@ DebugKit lib for Android allows you to use a fancy hovering debug tool to trigge
 
 * Android SDK 15+
 
+# Installation
+```groovy
+repositories {
+    maven { url 'https://dl.bintray.com/nebneb/DebugKit' }
+}
+
+dependencies {
+            compile 'com.hulab.android:debugkit:1.0.1'
+}
+```
+
 # Usage
 
 ```java
